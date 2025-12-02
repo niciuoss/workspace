@@ -1,5 +1,5 @@
 import "./styles.css";
-import MoviesList from "./components/MoviesList";
+import MoviesList from "./components/MovieList/MoviesList";
 
 export default function App() {
   return (
